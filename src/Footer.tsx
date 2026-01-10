@@ -5,11 +5,11 @@ const Footer = () => {
     const currentYear = new Date().getFullYear();
 
     return (
-        <footer className="bg-auron-bg/80 border-t border-white/5 pt-24 pb-12 relative z-50">
+        <footer className="bg-auron-bg/80 border-t border-white/5 pt-16 md:pt-24 pb-12 relative z-50">
             <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-white/10 to-transparent" />
 
             <div className="content-wrapper">
-                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 md:gap-16 mb-24">
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 md:gap-16 mb-16 md:mb-24">
                     {/* Brand Info */}
                     <div className="md:col-span-1 space-y-8">
                         <NavLink to="/" className="flex items-center space-x-3 group">
@@ -70,7 +70,7 @@ const Footer = () => {
                     </div>
                 </div>
 
-                <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0 opacity-50">
+                <div className="pt-8 md:pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0 opacity-50">
                     <p className="text-[11px] font-black text-auron-text-muted uppercase tracking-[0.4em] font-mono">
                         © {currentYear} AURON_TECH_LTD // ALL_SETTLEMENTS_FINAL.
                     </p>

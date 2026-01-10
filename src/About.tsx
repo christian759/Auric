@@ -50,7 +50,7 @@ const About = () => {
                         <Terminal className="w-5 h-5 text-auron-secondary" />
                         <span className="text-[10px] font-black uppercase tracking-[0.5em] text-auron-text-muted">ORIGIN_MANIFESTO_V4.0</span>
                     </div>
-                    <h2 className="text-4xl md:text-8xl lg:text-9xl font-black text-white mb-8 md:mb-12 tracking-tighter uppercase leading-[0.8] italic">
+                    <h2 className="text-3xl sm:text-6xl md:text-8xl lg:text-9xl font-black text-white mb-8 md:mb-12 tracking-tighter uppercase leading-[0.8] italic">
                         <KineticText type="chars">PURE</KineticText><br />
                         <KineticText type="chars" delay={0.2} className="text-auron-primary">SOVEREIGNTY.</KineticText>
                     </h2>
@@ -62,7 +62,7 @@ const About = () => {
                 </div>
 
                 {/* Core Pillars Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-40">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24 md:mb-40">
                     {[
                         { icon: Lock, title: "ZERO_CUSTODY", desc: "We never hold your keys. We never reconstruct them. Your assets are gated by mathematical shard consensus." },
                         { icon: Zap, title: "GRID_VELOCITY", desc: "Engineered for speed without compromising integrity. Real-time routing across 200+ liquidity channels." },
@@ -82,8 +82,8 @@ const About = () => {
                 <div className="mb-40 reveal-block bg-white/[0.01] border-y border-white/5 py-40">
                     <div className="max-w-4xl mx-auto space-y-20">
                         <div className="text-center">
-                            <h3 className="text-3xl md:text-5xl font-black text-white mb-8 tracking-tighter uppercase italic">TECHNICAL_CORE</h3>
-                            <div className="w-20 md:w-24 h-[1px] bg-auron-primary mx-auto" />
+                            <h3 className="text-2xl sm:text-4xl md:text-5xl font-black text-white mb-8 tracking-tighter uppercase italic">TECHNICAL_CORE</h3>
+                            <div className="w-16 md:w-24 h-[1px] bg-auron-primary mx-auto" />
                         </div>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
@@ -139,7 +139,7 @@ const About = () => {
                 {/* DEVELOPMENT ROADMAP */}
                 <div className="mb-40 reveal-block timeline-container relative">
                     <div className="text-center mb-24 md:mb-32">
-                        <h3 className="text-3xl md:text-5xl font-black text-white uppercase tracking-tighter mb-4 italic">STRATEGIC_TIMELINE</h3>
+                        <h3 className="text-2xl sm:text-4xl md:text-5xl font-black text-white uppercase tracking-tighter mb-4 italic">STRATEGIC_TIMELINE</h3>
                         <p className="text-[10px] font-black text-auron-primary uppercase tracking-[0.5em]">Future_Proofing_The_Grid</p>
                     </div>
 
@@ -155,14 +155,14 @@ const About = () => {
                             { step: "PHASE_04", date: "Q4_2026", title: "GOVERNANCE_AUTONOMY", desc: "Transitioning to a fully autonomous, immutable protocol controlled by shard-vote consensus.", side: "right", icon: Globe }
                         ].map((item, i) => (
                             <div key={i} className={`flex flex-col md:flex-row items-center justify-between gap-12 ${item.side === 'right' ? 'md:flex-row-reverse' : ''}`}>
-                                <div className="md:w-[45%] bg-white/[0.01] border border-white/5 p-8 md:p-10 relative group hover:bg-white/[0.03] transition-all w-full">
-                                    <div className="absolute top-0 left-0 w-20 h-1 bg-auron-primary mb-4" />
+                                <div className="md:w-[45%] bg-white/[0.01] border border-white/5 p-6 md:p-10 relative group hover:bg-white/[0.03] transition-all w-full">
+                                    <div className="absolute top-0 left-0 w-16 md:w-20 h-1 bg-auron-primary mb-4" />
                                     <div className="flex items-center justify-between mb-8">
-                                        <span className="text-[10px] font-black text-auron-primary uppercase tracking-widest">{item.step} // {item.date}</span>
-                                        <item.icon className="w-6 h-6 text-white opacity-20 group-hover:text-auron-primary group-hover:opacity-100 transition-all" />
+                                        <span className="text-[9px] md:text-[10px] font-black text-auron-primary uppercase tracking-widest">{item.step} // {item.date}</span>
+                                        <item.icon className="w-5 h-5 md:w-6 md:h-6 text-white opacity-20 group-hover:text-auron-primary group-hover:opacity-100 transition-all" />
                                     </div>
-                                    <h4 className="text-2xl font-black text-white uppercase tracking-widest mb-6">{item.title}</h4>
-                                    <p className="text-sm text-auron-text-muted leading-relaxed font-black uppercase tracking-widest">{item.desc}</p>
+                                    <h4 className="text-xl md:text-2xl font-black text-white uppercase tracking-widest mb-6">{item.title}</h4>
+                                    <p className="text-xs md:text-sm text-auron-text-muted leading-relaxed font-black uppercase tracking-widest">{item.desc}</p>
                                 </div>
                                 <div className="hidden md:flex w-12 h-12 bg-auron-bg-secondary border-2 border-auron-primary items-center justify-center rounded-sm z-20">
                                     <div className="w-3 h-3 bg-auron-primary animate-pulse" />

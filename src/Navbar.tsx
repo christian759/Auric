@@ -44,13 +44,13 @@ const Navbar = ({ isConnected, onConnect }: NavbarProps) => {
 
                 {/* Desktop Navigation - Higher visibility, lower breakpoint for mobile menu */}
                 <div className="hidden sm:flex items-center flex-1 justify-center">
-                    <div className="flex items-center space-x-1">
+                    <div className="flex items-center space-x-0.5 md:space-x-1">
                         {navLinks.map((link) => (
                             <NavLink
                                 key={link.name}
                                 to={link.path}
                                 className={({ isActive }) =>
-                                    `nav-item text-[10px] md:text-[11px] font-black uppercase tracking-[0.2em] px-3 md:px-5 py-2 transition-all hover:bg-white/5 rounded-[2px] ${isActive ? 'text-auron-primary border-b border-auron-primary' : 'text-white'}`
+                                    `nav-item text-[10px] md:text-[11px] font-black uppercase tracking-[0.15em] md:tracking-[0.2em] px-2 md:px-5 py-2 transition-all hover:bg-white/5 rounded-[2px] ${isActive ? 'text-auron-primary border-b border-auron-primary' : 'text-white'}`
                                 }
                             >
                                 {link.name}

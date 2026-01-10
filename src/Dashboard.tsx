@@ -33,7 +33,7 @@ const Dashboard = () => {
                             <Terminal className="w-4 h-4" />
                             <span>AURON_CONTROL_MODULE_V4.02</span>
                         </div>
-                        <h2 className="text-3xl md:text-7xl font-black text-white tracking-tighter uppercase leading-[0.85] italic">
+                        <h2 className="text-3xl sm:text-5xl md:text-7xl font-black text-white tracking-tighter uppercase leading-[0.85] italic">
                             <KineticText type="chars">CENTRAL</KineticText><br />
                             <KineticText type="chars" delay={0.2} className="text-auron-primary">TELEMETRY.</KineticText>
                         </h2>
@@ -59,7 +59,7 @@ const Dashboard = () => {
 
                 {/* Primary Metrics Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
-                    <div className="metric-card md:col-span-2 card p-10 bg-auron-bg border-white/10 relative overflow-hidden group">
+                    <div className="metric-card md:col-span-2 card p-6 sm:p-10 bg-auron-bg border-white/10 relative overflow-hidden group">
                         <div className="absolute top-0 right-0 p-4 opacity-5">
                             <BarChart3 className="w-48 h-48" />
                         </div>
@@ -82,7 +82,7 @@ const Dashboard = () => {
                         </div>
                     </div>
 
-                    <div className="metric-card card p-10 bg-auron-bg border-white/10 flex flex-col justify-between">
+                    <div className="metric-card card p-6 sm:p-10 bg-auron-bg border-white/10 flex flex-col justify-between">
                         <div className="flex justify-between items-start">
                             <p className="text-[10px] font-black text-auron-text-muted uppercase tracking-[0.5em]">VAULT_INTEGRITY</p>
                             <ShieldCheck className="w-5 h-5 text-auron-success" />
@@ -96,7 +96,7 @@ const Dashboard = () => {
                         </div>
                     </div>
 
-                    <div className="metric-card card p-10 bg-auron-bg border-white/10 flex flex-col justify-between">
+                    <div className="metric-card card p-6 sm:p-10 bg-auron-bg border-white/10 flex flex-col justify-between">
                         <div className="flex justify-between items-start">
                             <p className="text-[10px] font-black text-auron-text-muted uppercase tracking-[0.5em]">NODES_LOCAL</p>
                             <Cpu className="w-5 h-5 text-auron-primary" />
@@ -159,7 +159,7 @@ const Dashboard = () => {
                 </div>
 
                 {/* GOVERNANCE & COUNCIL */}
-                <div className="mb-24 reveal-block border-y border-white/5 py-24 bg-white/[0.01]">
+                <div className="mb-24 reveal-block border-y border-white/5 py-12 md:py-24 bg-white/[0.01]">
                     <div className="grid grid-cols-1 lg:grid-cols-3 gap-16">
                         <div className="lg:col-span-2 space-y-10">
                             <div className="flex items-center justify-between border-b border-white/5 pb-8">

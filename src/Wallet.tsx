@@ -37,7 +37,7 @@ const Wallet = ({ isConnected, onConnect }: WalletProps) => {
                         <Fingerprint className="w-5 h-5" />
                         <span>AUTH_VAULT_GATEWAY_V4.02</span>
                     </div>
-                    <h2 className="text-4xl md:text-7xl lg:text-8xl font-black text-white tracking-tighter uppercase leading-[0.85] mb-8 md:mb-12 italic">
+                    <h2 className="text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-black text-white tracking-tighter uppercase leading-[0.85] mb-8 md:mb-12 italic">
                         <KineticText type="chars">SECURE</KineticText><br />
                         <KineticText type="chars" delay={0.2} className="text-auron-primary">ISOLATION.</KineticText>
                     </h2>
@@ -78,7 +78,7 @@ const Wallet = ({ isConnected, onConnect }: WalletProps) => {
                                 { icon: Cpu, label: 'HARDWARE_ENCLAVE', status: 'ACTIVE', desc: 'Secure memory execution layer (TEE) verified at CPU level.' },
                                 { icon: Database, label: 'GLOBAL_LOCAL_HASH', status: 'SYNCED', desc: 'Local state hash matches global mesh distribution.' }
                             ].map((check, i) => (
-                                <div key={i} className="vault-card p-10 bg-white/[0.02] border border-white/5 space-y-6 flex flex-col justify-between">
+                                <div key={i} className="vault-card p-6 md:p-10 bg-white/[0.02] border border-white/5 space-y-6 flex flex-col justify-between">
                                     <div className="space-y-6">
                                         <div className="flex justify-between items-center">
                                             <check.icon className="w-6 h-6 text-white opacity-40" />
@@ -104,13 +104,13 @@ const Wallet = ({ isConnected, onConnect }: WalletProps) => {
                                         "Losing a device should not mean losing your future. Our Social Shard system
                                         allows for key reconstruction through trusted guardians or hardware-level backups."
                                     </p>
-                                    <div className="grid grid-cols-2 gap-6">
-                                        <div className="p-6 bg-white/[0.02] border border-white/5 space-y-3">
+                                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                        <div className="p-4 md:p-6 bg-white/[0.02] border border-white/5 space-y-3">
                                             <Smartphone className="w-6 h-6 text-white opacity-40" />
                                             <span className="text-[10px] font-black text-white uppercase tracking-widest block">SOCIAL_GUARDIANS</span>
                                             <p className="text-[9px] text-auron-text-muted font-black uppercase tracking-widest">Reconstruct keys through 3/5 trusted network contacts.</p>
                                         </div>
-                                        <div className="p-6 bg-white/[0.02] border border-white/5 space-y-3">
+                                        <div className="p-4 md:p-6 bg-white/[0.02] border border-white/5 space-y-3">
                                             <Box className="w-6 h-6 text-white opacity-40" />
                                             <span className="text-[10px] font-black text-white uppercase tracking-widest block">COLD_COLD_BACKUP</span>
                                             <p className="text-[9px] text-auron-text-muted font-black uppercase tracking-widest">Encrypted seed shards stored on physical NFC titanium cards.</p>
@@ -135,7 +135,7 @@ const Wallet = ({ isConnected, onConnect }: WalletProps) => {
                     <div className="flex flex-col space-y-16">
                         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
                             {/* Primary Identity Subsystem */}
-                            <div className="vault-card card p-12 bg-auron-bg-secondary flex flex-col justify-between relative overflow-hidden group">
+                            <div className="vault-card card p-6 sm:p-12 bg-auron-bg-secondary flex flex-col justify-between relative overflow-hidden group">
                                 <div className="absolute top-0 right-0 p-8 opacity-5"><Shield className="w-48 h-48" /></div>
                                 <div className="mb-12 relative z-10">
                                     <div className="flex items-center space-x-3 mb-10">
@@ -155,14 +155,14 @@ const Wallet = ({ isConnected, onConnect }: WalletProps) => {
                                         </div>
                                     </div>
 
-                                    <div className="grid grid-cols-2 gap-6 font-mono">
-                                        <div className="p-6 bg-white/[0.03] border border-white/5">
+                                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 font-mono">
+                                        <div className="p-4 md:p-6 bg-white/[0.03] border border-white/5">
                                             <p className="text-[9px] text-auron-text-muted uppercase font-black tracking-widest mb-2">AUTH_NET_FABRIC</p>
-                                            <p className="font-black text-white text-xl tracking-tighter uppercase">{walletInfo.network}</p>
+                                            <p className="font-black text-white text-base md:text-xl tracking-tighter uppercase">{walletInfo.network}</p>
                                         </div>
-                                        <div className="p-6 bg-white/[0.03] border border-white/5">
+                                        <div className="p-4 md:p-6 bg-white/[0.03] border border-white/5">
                                             <p className="text-[9px] text-auron-text-muted uppercase font-black tracking-widest mb-2">AUTH_SIG_VER</p>
-                                            <p className="font-black text-auron-success text-xl tracking-tighter">SEC_ED25519</p>
+                                            <p className="font-black text-auron-success text-base md:text-xl tracking-tighter">SEC_ED25519</p>
                                         </div>
                                     </div>
                                 </div>
@@ -174,7 +174,7 @@ const Wallet = ({ isConnected, onConnect }: WalletProps) => {
                             </div>
 
                             {/* Threat Surveillance Layer */}
-                            <div className="vault-card card p-12 space-y-10 bg-white/[0.01] relative overflow-hidden">
+                            <div className="vault-card card p-6 sm:p-12 space-y-10 bg-white/[0.01] relative overflow-hidden">
                                 <div className="flex justify-between items-center border-b border-white/5 pb-8">
                                     <h3 className="text-2xl font-black uppercase tracking-tighter italic">THREAT_SURVEILLANCE</h3>
                                     <ShieldAlert className="w-6 h-6 text-auron-error animate-pulse" />
@@ -204,7 +204,7 @@ const Wallet = ({ isConnected, onConnect }: WalletProps) => {
                         </div>
 
                         {/* HARDWARE_SECURITY_STACK */}
-                        <div className="vault-card border border-white/5 bg-white/[0.01] p-12">
+                        <div className="vault-card border border-white/5 bg-white/[0.01] p-6 md:p-12">
                             <div className="flex items-center space-x-4 mb-10">
                                 <h3 className="text-2xl font-black uppercase tracking-tighter italic">HARDWARE_SECURITY_STACK</h3>
                                 <div className="flex-1 h-[1px] bg-white/10" />

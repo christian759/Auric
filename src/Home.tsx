@@ -61,16 +61,16 @@ const Home = () => {
                                 <div className="p-2 border border-auron-primary/30 bg-auron-primary/5">
                                     <Terminal className="w-4 h-4 text-auron-primary" />
                                 </div>
-                                <span className="text-[10px] font-black uppercase tracking-[0.4em] text-auron-primary">PROTOCOL_STATE: ACTIVE</span>
+                                <span className="text-[9px] md:text-[10px] font-black uppercase tracking-[0.4em] text-auron-primary">PROTOCOL_STATE: ACTIVE</span>
                             </div>
 
-                            <h1 className="text-4xl md:text-7xl lg:text-8xl font-black text-white leading-[0.9] tracking-tighter uppercase mb-10">
+                            <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-black text-white leading-[0.9] tracking-tighter uppercase mb-8 md:mb-10">
                                 <KineticText type="chars">SOVEREIGN</KineticText><br />
                                 <span className="text-auron-primary italic">LIQUIDITY</span><br />
                                 <KineticText type="chars" delay={0.4}>CONTROL.</KineticText>
                             </h1>
 
-                            <p className="text-lg md:text-xl text-auron-text-secondary leading-relaxed font-medium max-w-xl mb-12 italic border-l-2 border-auron-primary/30 pl-8">
+                            <p className="text-base md:text-xl text-auron-text-secondary leading-relaxed font-medium max-w-xl mb-10 md:mb-12 italic border-l-2 border-auron-primary/30 pl-6 md:pl-8">
                                 "The indestructible digital protocol for high-velocity capital.
                                 No middleman. No custody. Just pure cryptographic intent."
                             </p>
@@ -134,7 +134,7 @@ const Home = () => {
                         <p className="text-lg text-auron-text-muted uppercase tracking-[0.2em] font-black">Building security through intentional complexity.</p>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24 items-center">
                         <div className="order-2 md:order-1 space-y-16">
                             {[
                                 { layer: "LAYER_01", title: "HARDWARE_ENCLAVE", desc: "Execution occurs within logically isolated TEE environments. Keys never touch standard RAM.", icon: Server },
@@ -221,7 +221,7 @@ const Home = () => {
             <section className="py-32 md:py-60 reveal-section relative overflow-hidden text-center">
                 <div className="absolute inset-0 bg-auron-primary/5 opacity-40" />
                 <div className="content-wrapper relative z-10">
-                    <h2 className="text-4xl md:text-8xl font-black text-white tracking-tighter uppercase leading-[0.8] mb-12 italic">
+                    <h2 className="text-3xl sm:text-6xl md:text-8xl font-black text-white tracking-tighter uppercase leading-[0.8] mb-12 italic">
                         ENTER THE <br />
                         <span className="text-auron-primary">SOVEREIGN ERA.</span>
                     </h2>

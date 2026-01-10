@@ -70,11 +70,11 @@ const Exchange = () => {
                                 <Target className="w-5 h-5" />
                                 <span>MARKET_ROUTING_GATEWAY_V4.1</span>
                             </div>
-                            <h2 className="text-3xl md:text-7xl font-black text-white leading-[0.85] tracking-tighter uppercase mb-10 italic">
+                            <h2 className="text-3xl sm:text-5xl md:text-7xl font-black text-white leading-[0.85] tracking-tighter uppercase mb-10 italic">
                                 <KineticText type="chars">LIQUIDITY</KineticText><br />
                                 <KineticText type="chars" delay={0.2} className="text-auron-secondary">INTERFACE.</KineticText>
                             </h2>
-                            <p className="text-lg text-auron-text-secondary leading-relaxed font-medium border-l-2 border-auron-secondary/30 pl-8 italic mb-10">
+                            <p className="text-lg text-auron-text-secondary leading-relaxed font-medium border-l-2 border-auron-secondary/30 pl-4 md:pl-8 italic mb-10">
                                 "Access curated, institutional-grade liquidity from over 42 decentralized pools.
                                 Our routing system computes 1,024 potential paths per second to ensure zero-slippage execution."
                             </p>
@@ -154,7 +154,7 @@ const Exchange = () => {
                                             placeholder="0.00"
                                             value={fromAmount}
                                             onChange={(e) => setFromAmount(e.target.value)}
-                                            className="bg-transparent text-3xl sm:text-5xl font-black text-white w-full outline-none placeholder-white/5 font-mono"
+                                            className="bg-transparent text-3xl sm:text-4xl md:text-5xl font-black text-white w-full outline-none placeholder-white/5 font-mono"
                                         />
                                         <button className="flex items-center space-x-3 bg-white/5 border border-white/10 px-4 py-2 hover:bg-white/10 transition-all">
                                             <img src={fromToken.icon} alt={fromToken.symbol} className="w-7 h-7 grayscale" />
@@ -190,7 +190,7 @@ const Exchange = () => {
                                             readOnly
                                             placeholder="0.00"
                                             value={toAmount}
-                                            className="bg-transparent text-3xl sm:text-5xl font-black text-white w-full outline-none placeholder-white/5 font-mono"
+                                            className="bg-transparent text-3xl sm:text-4xl md:text-5xl font-black text-white w-full outline-none placeholder-white/5 font-mono"
                                         />
                                         <button className="flex items-center space-x-3 bg-white/5 border border-white/10 px-4 py-2 hover:bg-white/10 transition-all">
                                             <img src={toToken.icon} alt={toToken.symbol} className="w-7 h-7 grayscale" />
