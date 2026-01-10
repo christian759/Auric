@@ -1,6 +1,5 @@
-import { useState, useEffect, useRef } from 'react';
+import { useState, useRef } from 'react';
 import { NavLink } from 'react-router-dom';
-import { gsap } from 'gsap';
 import { Menu, X, Wallet, Shield } from 'lucide-react';
 
 interface NavbarProps {
@@ -20,18 +19,7 @@ const Navbar = ({ isConnected, onConnect }: NavbarProps) => {
         { name: 'About', path: '/about' },
     ];
 
-    useEffect(() => {
-        const ctx = gsap.context(() => {
-            gsap.from(".nav-item", {
-                y: -10,
-                opacity: 0,
-                duration: 0.8,
-                stagger: 0.05,
-                ease: "power3.out"
-            });
-        }, navRef);
-        return () => ctx.revert();
-    }, []);
+
 
     return (
         <nav ref={navRef} className="fixed top-0 left-0 right-0 h-20 bg-auron-bg/95 border-b border-white/10 z-[9999] px-4 md:px-6">
