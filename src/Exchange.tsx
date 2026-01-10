@@ -70,7 +70,7 @@ const Exchange = () => {
                                 <Target className="w-5 h-5" />
                                 <span>MARKET_ROUTING_GATEWAY_V4.1</span>
                             </div>
-                            <h2 className="text-3xl sm:text-5xl md:text-7xl font-black text-white leading-[0.85] tracking-tighter uppercase mb-10 italic">
+                            <h2 className="text-2xl xs:text-3xl sm:text-5xl md:text-7xl font-black text-white leading-[0.85] tracking-tighter uppercase mb-8 xs:mb-10 italic">
                                 <KineticText type="chars">LIQUIDITY</KineticText><br />
                                 <KineticText type="chars" delay={0.2} className="text-auron-secondary">INTERFACE.</KineticText>
                             </h2>
@@ -87,25 +87,25 @@ const Exchange = () => {
 
                         {/* Live Market Condition Block */}
                         <div className="grid grid-cols-2 gap-4">
-                            <div className="bg-white/[0.02] border border-white/5 p-8 space-y-6">
+                            <div className="bg-white/[0.02] border border-white/5 p-4 xs:p-8 space-y-4 xs:space-y-6">
                                 <div className="flex items-center space-x-3 text-auron-success">
                                     <BarChart className="w-5 h-5" />
                                     <span className="text-[10px] font-black uppercase tracking-widest">ORDER_BOOK_DEPTH</span>
                                 </div>
                                 <div>
-                                    <p className="text-4xl font-black text-white font-mono leading-none mb-2">$42.8M</p>
-                                    <p className="text-[9px] text-auron-text-muted font-black uppercase tracking-widest">INSTANT_LIQUIDITY_VAL</p>
+                                    <p className="text-2xl xs:text-4xl font-black text-white font-mono leading-none mb-2">$42.8M</p>
+                                    <p className="text-[8px] xs:text-[9px] text-auron-text-muted font-black uppercase tracking-widest">INSTANT_LIQUIDITY_VAL</p>
                                 </div>
                                 <div className="h-1 bg-white/5 w-full"><div className="bg-auron-success h-full w-[80%]" /></div>
                             </div>
-                            <div className="bg-white/[0.02] border border-white/5 p-8 space-y-6">
+                            <div className="bg-white/[0.02] border border-white/5 p-4 xs:p-8 space-y-4 xs:space-y-6">
                                 <div className="flex items-center space-x-3 text-auron-primary">
                                     <Box className="w-5 h-5" />
                                     <span className="text-[10px] font-black uppercase tracking-widest">BLOCK_FINALITY</span>
                                 </div>
                                 <div>
-                                    <p className="text-4xl font-black text-white font-mono leading-none mb-2">1.2S</p>
-                                    <p className="text-[9px] text-auron-text-muted font-black uppercase tracking-widest">PROJECTED_SETTLE_TIME</p>
+                                    <p className="text-2xl xs:text-4xl font-black text-white font-mono leading-none mb-2">1.2S</p>
+                                    <p className="text-[8px] xs:text-[9px] text-auron-text-muted font-black uppercase tracking-widest">PROJECTED_SETTLE_TIME</p>
                                 </div>
                                 <div className="h-1 bg-white/5 w-full"><div className="bg-auron-primary h-full w-[40%]" /></div>
                             </div>
@@ -127,7 +127,7 @@ const Exchange = () => {
 
                     {/* Right Side: Execution Pad */}
                     <div className="swap-pad md:sticky md:top-32">
-                        <div className="card w-full max-w-lg shadow-2xl border-white/10 p-6 md:p-10 bg-auron-bg-secondary relative">
+                        <div className="card w-full max-w-lg shadow-2xl border-white/10 p-4 xs:p-6 md:p-10 bg-auron-bg-secondary relative">
                             <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-auron-primary to-transparent opacity-50" />
 
                             <div className="flex items-center justify-between mb-10">
@@ -154,7 +154,7 @@ const Exchange = () => {
                                             placeholder="0.00"
                                             value={fromAmount}
                                             onChange={(e) => setFromAmount(e.target.value)}
-                                            className="bg-transparent text-3xl sm:text-4xl md:text-5xl font-black text-white w-full outline-none placeholder-white/5 font-mono"
+                                            className="bg-transparent text-2xl xs:text-3xl sm:text-4xl md:text-5xl font-black text-white w-full outline-none placeholder-white/5 font-mono"
                                         />
                                         <button className="flex items-center space-x-3 bg-white/5 border border-white/10 px-4 py-2 hover:bg-white/10 transition-all">
                                             <img src={fromToken.icon} alt={fromToken.symbol} className="w-7 h-7 grayscale" />
@@ -190,7 +190,7 @@ const Exchange = () => {
                                             readOnly
                                             placeholder="0.00"
                                             value={toAmount}
-                                            className="bg-transparent text-3xl sm:text-4xl md:text-5xl font-black text-white w-full outline-none placeholder-white/5 font-mono"
+                                            className="bg-transparent text-2xl xs:text-3xl sm:text-4xl md:text-5xl font-black text-white w-full outline-none placeholder-white/5 font-mono"
                                         />
                                         <button className="flex items-center space-x-3 bg-white/5 border border-white/10 px-4 py-2 hover:bg-white/10 transition-all">
                                             <img src={toToken.icon} alt={toToken.symbol} className="w-7 h-7 grayscale" />

@@ -20,6 +20,8 @@
   --grid-color: rgba(255, 255, 255, 0.03);
 
   --font-inter: "Inter", system-ui, sans-serif;
+
+  --breakpoint-xs: 375px;
 }
 
 /* Base Styles */

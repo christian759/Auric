@@ -64,23 +64,23 @@ const Home = () => {
                                 <span className="text-[9px] md:text-[10px] font-black uppercase tracking-[0.4em] text-auron-primary">PROTOCOL_STATE: ACTIVE</span>
                             </div>
 
-                            <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-black text-white leading-[0.9] tracking-tighter uppercase mb-8 md:mb-10">
+                            <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-black text-white leading-[0.9] tracking-tighter uppercase mb-6 md:mb-10">
                                 <KineticText type="chars">SOVEREIGN</KineticText><br />
                                 <span className="text-auron-primary italic">LIQUIDITY</span><br />
                                 <KineticText type="chars" delay={0.4}>CONTROL.</KineticText>
                             </h1>
 
-                            <p className="text-base md:text-xl text-auron-text-secondary leading-relaxed font-medium max-w-xl mb-10 md:mb-12 italic border-l-2 border-auron-primary/30 pl-6 md:pl-8">
+                            <p className="text-sm xs:text-base md:text-xl text-auron-text-secondary leading-relaxed font-medium max-w-xl mb-8 md:mb-12 italic border-l-2 border-auron-primary/30 pl-4 md:pl-8">
                                 "The indestructible digital protocol for high-velocity capital.
                                 No middleman. No custody. Just pure cryptographic intent."
                             </p>
 
-                            <div className="flex flex-col sm:flex-row gap-4">
-                                <NavLink to="/exchange" className="bg-auron-primary text-white px-10 py-5 text-[11px] font-black uppercase tracking-[0.3em] group flex items-center justify-center space-x-3 transition-all hover:bg-auron-primary-dark">
+                            <div className="flex flex-col sm:flex-row gap-3 md:gap-4">
+                                <NavLink to="/exchange" className="bg-auron-primary text-white px-6 xs:px-10 py-4 xs:py-5 text-[10px] xs:text-[11px] font-black uppercase tracking-[0.3em] group flex items-center justify-center space-x-3 transition-all hover:bg-auron-primary-dark">
                                     <span>INITIALIZE_MANIFEST</span>
                                     <ChevronRight className="w-4 h-4 group-hover:translate-x-2 transition-transform" />
                                 </NavLink>
-                                <NavLink to="/wallet" className="border border-white/10 text-white px-10 py-5 text-[11px] font-black uppercase tracking-[0.3em] hover:bg-white/5 transition-all text-center">
+                                <NavLink to="/wallet" className="border border-white/10 text-white px-6 xs:px-10 py-4 xs:py-5 text-[10px] xs:text-[11px] font-black uppercase tracking-[0.3em] hover:bg-white/5 transition-all text-center">
                                     SYNC_SECURE_VAULT
                                 </NavLink>
                             </div>
@@ -114,8 +114,8 @@ const Home = () => {
                             <div key={stat.label} className="flex flex-col space-y-2">
                                 <span className="text-[9px] font-black text-auron-primary uppercase tracking-[0.4em]">{stat.label}</span>
                                 <div className="flex items-baseline space-x-2">
-                                    <span className="text-3xl font-black text-white font-mono">{stat.value}</span>
-                                    <span className="text-[10px] text-auron-text-muted font-black uppercase">{stat.unit}</span>
+                                    <span className="text-2xl xs:text-3xl font-black text-white font-mono">{stat.value}</span>
+                                    <span className="text-[9px] xs:text-[10px] text-auron-text-muted font-black uppercase">{stat.unit}</span>
                                 </div>
                                 <div className="h-[2px] bg-white/5 w-full relative">
                                     <div className="absolute inset-0 bg-auron-primary/40 animate-pulse" style={{ width: '60%' }} />
@@ -143,14 +143,14 @@ const Home = () => {
                             ].map((item, i) => (
                                 <div key={i} className="flex space-x-10 group cursor-default">
                                     <div className="shrink-0">
-                                        <div className="w-16 h-16 border border-white/10 bg-white/[0.02] flex items-center justify-center group-hover:border-auron-primary/50 transition-all">
-                                            <item.icon className="w-7 h-7 text-auron-text-muted group-hover:text-auron-primary transition-colors" />
+                                        <div className="w-12 h-12 xs:w-16 xs:h-16 border border-white/10 bg-white/[0.02] flex items-center justify-center group-hover:border-auron-primary/50 transition-all">
+                                            <item.icon className="w-5 h-5 xs:w-7 xs:h-7 text-auron-text-muted group-hover:text-auron-primary transition-colors" />
                                         </div>
                                     </div>
                                     <div className="space-y-3">
                                         <span className="text-[10px] font-black text-auron-primary tracking-[0.5em]">{item.layer}</span>
-                                        <h3 className="text-2xl font-black text-white tracking-widest uppercase">{item.title}</h3>
-                                        <p className="text-sm text-auron-text-muted font-black uppercase leading-relaxed tracking-wider">{item.desc}</p>
+                                        <h3 className="text-xl xs:text-2xl font-black text-white tracking-widest uppercase">{item.title}</h3>
+                                        <p className="text-xs xs:text-sm text-auron-text-muted font-black uppercase leading-relaxed tracking-wider">{item.desc}</p>
                                     </div>
                                 </div>
                             ))}

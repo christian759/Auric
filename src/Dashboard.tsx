@@ -33,7 +33,7 @@ const Dashboard = () => {
                             <Terminal className="w-4 h-4" />
                             <span>AURON_CONTROL_MODULE_V4.02</span>
                         </div>
-                        <h2 className="text-3xl sm:text-5xl md:text-7xl font-black text-white tracking-tighter uppercase leading-[0.85] italic">
+                        <h2 className="text-2xl xs:text-3xl sm:text-5xl md:text-7xl font-black text-white tracking-tighter uppercase leading-[0.85] italic">
                             <KineticText type="chars">CENTRAL</KineticText><br />
                             <KineticText type="chars" delay={0.2} className="text-auron-primary">TELEMETRY.</KineticText>
                         </h2>
@@ -58,17 +58,17 @@ const Dashboard = () => {
                 </div>
 
                 {/* Primary Metrics Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
-                    <div className="metric-card md:col-span-2 card p-6 sm:p-10 bg-auron-bg border-white/10 relative overflow-hidden group">
+                <div className="grid grid-cols-1 md:grid-cols-4 gap-4 xs:gap-6 mb-12">
+                    <div className="metric-card md:col-span-2 card p-4 xs:p-6 sm:p-10 bg-auron-bg border-white/10 relative overflow-hidden group">
                         <div className="absolute top-0 right-0 p-4 opacity-5">
                             <BarChart3 className="w-48 h-48" />
                         </div>
                         <p className="text-[10px] font-black text-auron-text-muted uppercase tracking-[0.5em] mb-4">TOTAL_LIQUID_VALUE</p>
-                        <div className="flex items-baseline space-x-3 mb-8">
-                            <span className="text-4xl sm:text-6xl md:text-7xl font-black text-white font-mono leading-none tracking-tighter">
+                        <div className="flex items-baseline space-x-2 xs:space-x-3 mb-6 xs:mb-8">
+                            <span className="text-3xl xs:text-4xl sm:text-6xl md:text-7xl font-black text-white font-mono leading-none tracking-tighter">
                                 {walletInfo.totalBalanceUsd}
                             </span>
-                            <span className="text-lg md:text-xl font-black text-auron-primary">USD</span>
+                            <span className="text-base xs:text-lg md:text-xl font-black text-auron-primary">USD</span>
                         </div>
                         <div className="flex items-center space-x-8 border-t border-white/5 pt-8">
                             <div className="flex flex-col">
@@ -82,28 +82,28 @@ const Dashboard = () => {
                         </div>
                     </div>
 
-                    <div className="metric-card card p-6 sm:p-10 bg-auron-bg border-white/10 flex flex-col justify-between">
+                    <div className="metric-card card p-4 xs:p-6 sm:p-10 bg-auron-bg border-white/10 flex flex-col justify-between">
                         <div className="flex justify-between items-start">
                             <p className="text-[10px] font-black text-auron-text-muted uppercase tracking-[0.5em]">VAULT_INTEGRITY</p>
                             <ShieldCheck className="w-5 h-5 text-auron-success" />
                         </div>
-                        <div className="my-8">
-                            <span className="text-6xl font-black text-white font-mono">98</span>
-                            <span className="text-lg font-black text-auron-text-muted">/100</span>
+                        <div className="my-6 xs:my-8">
+                            <span className="text-4xl xs:text-6xl font-black text-white font-mono">98</span>
+                            <span className="text-base xs:text-lg font-black text-auron-text-muted">/100</span>
                         </div>
                         <div className="w-full bg-white/5 h-1 rounded-full overflow-hidden">
                             <div className="bg-auron-success h-full w-[98%]" />
                         </div>
                     </div>
 
-                    <div className="metric-card card p-6 sm:p-10 bg-auron-bg border-white/10 flex flex-col justify-between">
+                    <div className="metric-card card p-4 xs:p-6 sm:p-10 bg-auron-bg border-white/10 flex flex-col justify-between">
                         <div className="flex justify-between items-start">
                             <p className="text-[10px] font-black text-auron-text-muted uppercase tracking-[0.5em]">NODES_LOCAL</p>
                             <Cpu className="w-5 h-5 text-auron-primary" />
                         </div>
-                        <div className="my-8">
-                            <span className="text-6xl font-black text-white font-mono">12</span>
-                            <span className="text-lg font-black text-auron-text-muted">SIG</span>
+                        <div className="my-6 xs:my-8">
+                            <span className="text-4xl xs:text-6xl font-black text-white font-mono">12</span>
+                            <span className="text-base xs:text-lg font-black text-auron-text-muted">SIG</span>
                         </div>
                         <p className="text-[10px] text-auron-text-muted italic font-mono uppercase tracking-widest text-right">SYNC_CURRENT</p>
                     </div>
@@ -137,7 +137,7 @@ const Dashboard = () => {
                                 { label: 'CURVE_LIQUIDITY_MESH', value: '11.12%', status: 'HIGH_DEPTH', icon: Share2 },
                                 { label: 'BALANCER_INDEX_VAULT', value: '6.20%', status: 'LOW_RISK', icon: Layout }
                             ].map((pool, i) => (
-                                <div key={i} className="bg-auron-bg-secondary border border-white/5 p-8 flex items-center justify-between group hover:bg-white/[0.03] transition-all">
+                                <div key={i} className="bg-auron-bg-secondary border border-white/5 p-4 xs:p-8 flex items-center justify-between group hover:bg-white/[0.03] transition-all">
                                     <div className="flex items-center space-x-6">
                                         <div className="p-3 bg-white/5 border border-white/10 group-hover:border-auron-primary/30 transition-all">
                                             <pool.icon className="w-6 h-6 text-white opacity-40 group-hover:text-auron-primary transition-colors" />
@@ -148,8 +148,8 @@ const Dashboard = () => {
                                         </div>
                                     </div>
                                     <div className="text-right">
-                                        <span className="text-3xl font-black text-white font-mono">{pool.value}</span>
-                                        <p className="text-[9px] font-black text-auron-primary uppercase tracking-widest mt-1">APY_EST_NET</p>
+                                        <span className="text-xl xs:text-3xl font-black text-white font-mono">{pool.value}</span>
+                                        <p className="text-[8px] xs:text-[9px] font-black text-auron-primary uppercase tracking-widest mt-1">APY_EST_NET</p>
                                     </div>
                                 </div>
                             ))}

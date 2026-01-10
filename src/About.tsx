@@ -50,7 +50,7 @@ const About = () => {
                         <Terminal className="w-5 h-5 text-auron-secondary" />
                         <span className="text-[10px] font-black uppercase tracking-[0.5em] text-auron-text-muted">ORIGIN_MANIFESTO_V4.0</span>
                     </div>
-                    <h2 className="text-3xl sm:text-6xl md:text-8xl lg:text-9xl font-black text-white mb-8 md:mb-12 tracking-tighter uppercase leading-[0.8] italic">
+                    <h2 className="text-2xl xs:text-3xl sm:text-6xl md:text-8xl lg:text-9xl font-black text-white mb-8 md:mb-12 tracking-tighter uppercase leading-[0.8] italic">
                         <KineticText type="chars">PURE</KineticText><br />
                         <KineticText type="chars" delay={0.2} className="text-auron-primary">SOVEREIGNTY.</KineticText>
                     </h2>
@@ -68,7 +68,7 @@ const About = () => {
                         { icon: Zap, title: "GRID_VELOCITY", desc: "Engineered for speed without compromising integrity. Real-time routing across 200+ liquidity channels." },
                         { icon: Shield, title: "MPC_ENCLAVE", desc: "Identity sharding across geo-isolated hardware enclaves prevents single-point failure." }
                     ].map((pillar, i) => (
-                        <div key={i} className="reveal-block p-8 md:p-12 bg-white/[0.02] border border-white/5 hover:border-auron-primary/30 transition-all flex flex-col group">
+                        <div key={i} className="reveal-block p-4 xs:p-8 md:p-12 bg-white/[0.02] border border-white/5 hover:border-auron-primary/30 transition-all flex flex-col group">
                             <div className="w-14 h-14 bg-auron-bg border border-white/10 flex items-center justify-center mb-8 group-hover:scale-110 transition-transform">
                                 <pillar.icon className="w-7 h-7 text-auron-primary" />
                             </div>
@@ -79,10 +79,10 @@ const About = () => {
                 </div>
 
                 {/* Technical Deep Dive */}
-                <div className="mb-40 reveal-block bg-white/[0.01] border-y border-white/5 py-40">
+                <div className="mb-24 xs:mb-40 reveal-block bg-white/[0.01] border-y border-white/5 py-20 xs:py-40">
                     <div className="max-w-4xl mx-auto space-y-20">
                         <div className="text-center">
-                            <h3 className="text-2xl sm:text-4xl md:text-5xl font-black text-white mb-8 tracking-tighter uppercase italic">TECHNICAL_CORE</h3>
+                            <h3 className="text-xl xs:text-2xl sm:text-4xl md:text-5xl font-black text-white mb-6 xs:mb-8 tracking-tighter uppercase italic">TECHNICAL_CORE</h3>
                             <div className="w-16 md:w-24 h-[1px] bg-auron-primary mx-auto" />
                         </div>
 
@@ -155,7 +155,7 @@ const About = () => {
                             { step: "PHASE_04", date: "Q4_2026", title: "GOVERNANCE_AUTONOMY", desc: "Transitioning to a fully autonomous, immutable protocol controlled by shard-vote consensus.", side: "right", icon: Globe }
                         ].map((item, i) => (
                             <div key={i} className={`flex flex-col md:flex-row items-center justify-between gap-12 ${item.side === 'right' ? 'md:flex-row-reverse' : ''}`}>
-                                <div className="md:w-[45%] bg-white/[0.01] border border-white/5 p-6 md:p-10 relative group hover:bg-white/[0.03] transition-all w-full">
+                                <div className="md:w-[45%] bg-white/[0.01] border border-white/5 p-4 xs:p-6 md:p-10 relative group hover:bg-white/[0.03] transition-all w-full">
                                     <div className="absolute top-0 left-0 w-16 md:w-20 h-1 bg-auron-primary mb-4" />
                                     <div className="flex items-center justify-between mb-8">
                                         <span className="text-[9px] md:text-[10px] font-black text-auron-primary uppercase tracking-widest">{item.step} // {item.date}</span>

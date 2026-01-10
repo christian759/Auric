@@ -37,7 +37,7 @@ const Wallet = ({ isConnected, onConnect }: WalletProps) => {
                         <Fingerprint className="w-5 h-5" />
                         <span>AUTH_VAULT_GATEWAY_V4.02</span>
                     </div>
-                    <h2 className="text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-black text-white tracking-tighter uppercase leading-[0.85] mb-8 md:mb-12 italic">
+                    <h2 className="text-2xl xs:text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-black text-white tracking-tighter uppercase leading-[0.85] mb-8 md:mb-12 italic">
                         <KineticText type="chars">SECURE</KineticText><br />
                         <KineticText type="chars" delay={0.2} className="text-auron-primary">ISOLATION.</KineticText>
                     </h2>
@@ -53,12 +53,12 @@ const Wallet = ({ isConnected, onConnect }: WalletProps) => {
                 {!isConnected ? (
                     /* Initial Gate */
                     <div className="flex flex-col space-y-16">
-                        <div className="vault-card card p-8 md:p-20 text-center bg-auron-bg-secondary border-white/10 group relative overflow-hidden">
+                        <div className="vault-card card p-4 xs:p-8 md:p-20 text-center bg-auron-bg-secondary border-white/10 group relative overflow-hidden">
                             <div className="absolute top-0 right-0 w-64 h-64 bg-auron-primary/5 blur-[100px]" />
                             <div className="w-24 h-24 bg-auron-bg border border-white/10 mx-auto flex items-center justify-center mb-10 transition-transform group-hover:rotate-[22.5deg] relative z-10 shadow-2xl">
                                 <Lock className="w-12 h-12 text-auron-primary" />
                             </div>
-                            <h3 className="text-2xl md:text-4xl font-black text-white uppercase tracking-tighter mb-6 relative z-10">VAULT_LOCK_PENDING</h3>
+                            <h3 className="text-xl xs:text-2xl md:text-4xl font-black text-white uppercase tracking-tighter mb-4 xs:mb-6 relative z-10">VAULT_LOCK_PENDING</h3>
                             <p className="text-sm md:text-base text-auron-text-secondary max-w-2xl mx-auto mb-10 md:mb-16 font-mono uppercase tracking-[0.2em] leading-loose italic relative z-10">
                                 Cryptographic signature required to reconstruct local identity shards.
                                 Secure boot attestation check in progress. All keystrokes are logically isolated.
@@ -135,7 +135,7 @@ const Wallet = ({ isConnected, onConnect }: WalletProps) => {
                     <div className="flex flex-col space-y-16">
                         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
                             {/* Primary Identity Subsystem */}
-                            <div className="vault-card card p-6 sm:p-12 bg-auron-bg-secondary flex flex-col justify-between relative overflow-hidden group">
+                            <div className="vault-card card p-4 xs:p-6 sm:p-12 bg-auron-bg-secondary flex flex-col justify-between relative overflow-hidden group">
                                 <div className="absolute top-0 right-0 p-8 opacity-5"><Shield className="w-48 h-48" /></div>
                                 <div className="mb-12 relative z-10">
                                     <div className="flex items-center space-x-3 mb-10">
@@ -146,7 +146,7 @@ const Wallet = ({ isConnected, onConnect }: WalletProps) => {
                                     <div className="space-y-4 mb-10">
                                         <label className="text-[10px] font-black text-auron-text-muted uppercase tracking-[0.5em] block">PROTOCOL_ID_MANIFEST</label>
                                         <div className="flex items-center justify-between bg-auron-bg p-6 border border-white/10 group-hover:border-auron-primary/30 transition-all font-mono">
-                                            <span className="text-sm sm:text-lg md:text-xl text-white truncate max-w-[150px] sm:max-w-none font-black">
+                                            <span className="text-xs xs:text-sm sm:text-lg md:text-xl text-white truncate max-w-[120px] xs:max-w-[150px] sm:max-w-none font-black">
                                                 {walletInfo.address.toUpperCase()}
                                             </span>
                                             <button onClick={copyAddress} className="p-4 bg-white/5 hover:bg-auron-primary/20 text-auron-primary border border-white/10 transition-all">
@@ -174,7 +174,7 @@ const Wallet = ({ isConnected, onConnect }: WalletProps) => {
                             </div>
 
                             {/* Threat Surveillance Layer */}
-                            <div className="vault-card card p-6 sm:p-12 space-y-10 bg-white/[0.01] relative overflow-hidden">
+                            <div className="vault-card card p-4 xs:p-6 sm:p-12 space-y-8 xs:space-y-10 bg-white/[0.01] relative overflow-hidden">
                                 <div className="flex justify-between items-center border-b border-white/5 pb-8">
                                     <h3 className="text-2xl font-black uppercase tracking-tighter italic">THREAT_SURVEILLANCE</h3>
                                     <ShieldAlert className="w-6 h-6 text-auron-error animate-pulse" />
