@@ -70,7 +70,7 @@ const Exchange = () => {
                                 <Target className="w-5 h-5" />
                                 <span>MARKET_ROUTING_GATEWAY_V4.1</span>
                             </div>
-                            <h2 className="text-2xl xs:text-3xl sm:text-5xl md:text-7xl font-black text-white leading-[0.85] tracking-tighter uppercase mb-8 xs:mb-10 italic">
+                            <h2 className="text-[clamp(1.5rem,8vw,5rem)] font-black text-white leading-[0.85] tracking-tighter uppercase mb-8 xs:mb-10 italic">
                                 <KineticText type="chars">LIQUIDITY</KineticText><br />
                                 <KineticText type="chars" delay={0.2} className="text-auron-secondary">INTERFACE.</KineticText>
                             </h2>
@@ -93,7 +93,7 @@ const Exchange = () => {
                                     <span className="text-[10px] font-black uppercase tracking-widest">ORDER_BOOK_DEPTH</span>
                                 </div>
                                 <div>
-                                    <p className="text-2xl xs:text-4xl font-black text-white font-mono leading-none mb-2">$42.8M</p>
+                                    <p className="text-[clamp(1.25rem,6vw,3rem)] font-black text-white font-mono leading-none mb-2">$42.8M</p>
                                     <p className="text-[8px] xs:text-[9px] text-auron-text-muted font-black uppercase tracking-widest">INSTANT_LIQUIDITY_VAL</p>
                                 </div>
                                 <div className="h-1 bg-white/5 w-full"><div className="bg-auron-success h-full w-[80%]" /></div>
@@ -104,7 +104,7 @@ const Exchange = () => {
                                     <span className="text-[10px] font-black uppercase tracking-widest">BLOCK_FINALITY</span>
                                 </div>
                                 <div>
-                                    <p className="text-2xl xs:text-4xl font-black text-white font-mono leading-none mb-2">1.2S</p>
+                                    <p className="text-[clamp(1.25rem,6vw,3rem)] font-black text-white font-mono leading-none mb-2">1.2S</p>
                                     <p className="text-[8px] xs:text-[9px] text-auron-text-muted font-black uppercase tracking-widest">PROJECTED_SETTLE_TIME</p>
                                 </div>
                                 <div className="h-1 bg-white/5 w-full"><div className="bg-auron-primary h-full w-[40%]" /></div>
@@ -154,7 +154,7 @@ const Exchange = () => {
                                             placeholder="0.00"
                                             value={fromAmount}
                                             onChange={(e) => setFromAmount(e.target.value)}
-                                            className="bg-transparent text-2xl xs:text-3xl sm:text-4xl md:text-5xl font-black text-white w-full outline-none placeholder-white/5 font-mono"
+                                            className="bg-transparent text-[clamp(1.25rem,6vw,3.5rem)] font-black text-white w-full outline-none placeholder-white/5 font-mono"
                                         />
                                         <button className="flex items-center space-x-3 bg-white/5 border border-white/10 px-4 py-2 hover:bg-white/10 transition-all">
                                             <img src={fromToken.icon} alt={fromToken.symbol} className="w-7 h-7 grayscale" />
@@ -190,7 +190,7 @@ const Exchange = () => {
                                             readOnly
                                             placeholder="0.00"
                                             value={toAmount}
-                                            className="bg-transparent text-2xl xs:text-3xl sm:text-4xl md:text-5xl font-black text-white w-full outline-none placeholder-white/5 font-mono"
+                                            className="bg-transparent text-[clamp(1.25rem,6vw,3.5rem)] font-black text-white w-full outline-none placeholder-white/5 font-mono"
                                         />
                                         <button className="flex items-center space-x-3 bg-white/5 border border-white/10 px-4 py-2 hover:bg-white/10 transition-all">
                                             <img src={toToken.icon} alt={toToken.symbol} className="w-7 h-7 grayscale" />

@@ -12,9 +12,9 @@ const Footer = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 md:gap-16 mb-16 md:mb-24">
                     {/* Brand Info */}
                     <div className="md:col-span-1 space-y-8">
-                        <NavLink to="/" className="flex items-center space-x-3 group">
-                            <Shield className="w-9 h-9 text-auron-primary transition-transform group-hover:rotate-12" />
-                            <span className="text-3xl font-black tracking-tighter text-white">AURON</span>
+                        <NavLink to="/" className="flex items-center space-x-2 xs:space-x-3 group">
+                            <Shield className="w-7 h-7 xs:w-9 xs:h-9 text-auron-primary transition-transform group-hover:rotate-12" />
+                            <span className="text-2xl xs:text-3xl font-black tracking-tighter text-white">AURON</span>
                         </NavLink>
                         <p className="text-auron-text-muted text-xs font-bold uppercase tracking-widest leading-loose border-l-2 border-white/5 pl-6 italic">
                             Institutional-grade self-custodial infrastructure. Designed for the indestructible digital future.
@@ -60,10 +60,10 @@ const Footer = () => {
                             <span>SIGNAL_BROADCAST</span>
                         </h4>
                         <div className="flex items-center space-x-3">
-                            <a href="#" className="p-4 bg-white/[0.03] border border-white/10 text-auron-text-muted hover:text-auron-primary hover:border-auron-primary/30 transition-all">
+                            <a href="#" className="p-3 xs:p-4 bg-white/[0.03] border border-white/10 text-auron-text-muted hover:text-auron-primary hover:border-auron-primary/30 transition-all">
                                 <Twitter className="w-5 h-5" />
                             </a>
-                            <a href="#" className="p-4 bg-white/[0.03] border border-white/10 text-auron-text-muted hover:text-auron-primary hover:border-auron-primary/30 transition-all">
+                            <a href="#" className="p-3 xs:p-4 bg-white/[0.03] border border-white/10 text-auron-text-muted hover:text-auron-primary hover:border-auron-primary/30 transition-all">
                                 <Github className="w-5 h-5" />
                             </a>
                         </div>
@@ -71,14 +71,14 @@ const Footer = () => {
                 </div>
 
                 <div className="pt-8 md:pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0 opacity-50">
-                    <p className="text-[11px] font-black text-auron-text-muted uppercase tracking-[0.4em] font-mono">
+                    <p className="text-[9px] xs:text-[11px] font-black text-auron-text-muted uppercase tracking-[0.2em] xs:tracking-[0.4em] font-mono text-center md:text-left">
                         © {currentYear} AURON_TECH_LTD // ALL_SETTLEMENTS_FINAL.
                     </p>
-                    <div className="flex items-center space-x-6 text-[11px] font-black text-auron-text-muted uppercase tracking-[0.4em] font-mono">
+                    <div className="flex items-center space-x-4 xs:space-x-6 text-[9px] xs:text-[11px] font-black text-auron-text-muted uppercase tracking-[0.2em] xs:tracking-[0.4em] font-mono">
                         <span>LATENCY: 0.02ms</span>
                         <span className="flex items-center space-x-2 text-auron-success">
                             <span className="w-1.5 h-1.5 rounded-full bg-current animate-pulse" />
-                            <span>GRID_STATUS_STABLE</span>
+                            <span className="truncate max-w-[80px] xs:max-w-none">GRID_STABLE</span>
                         </span>
                     </div>
                 </div>

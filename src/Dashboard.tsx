@@ -33,21 +33,21 @@ const Dashboard = () => {
                             <Terminal className="w-4 h-4" />
                             <span>AURON_CONTROL_MODULE_V4.02</span>
                         </div>
-                        <h2 className="text-2xl xs:text-3xl sm:text-5xl md:text-7xl font-black text-white tracking-tighter uppercase leading-[0.85] italic">
+                        <h2 className="text-[clamp(1.5rem,7vw,5rem)] font-black text-white tracking-tighter uppercase leading-[0.85] italic">
                             <KineticText type="chars">CENTRAL</KineticText><br />
                             <KineticText type="chars" delay={0.2} className="text-auron-primary">TELEMETRY.</KineticText>
                         </h2>
                     </div>
 
                     <div className="flex flex-col items-end gap-3 font-mono text-right">
-                        <div className="flex items-center space-x-6 p-4 bg-white/5 border border-white/10 rounded-[2px]">
+                        <div className="flex items-center space-x-4 xs:space-x-6 p-3 xs:p-4 bg-white/5 border border-white/10 rounded-[2px] w-full xs:w-auto">
                             <div className="flex flex-col">
-                                <span className="text-[9px] text-auron-text-muted uppercase tracking-widest font-black">GRID_STATUS</span>
-                                <span className="text-auron-success text-xs font-black">STABLE_001_VERIFIED</span>
+                                <span className="text-[8px] xs:text-[9px] text-auron-text-muted uppercase tracking-widest font-black">GRID_STATUS</span>
+                                <span className="text-auron-success text-[10px] xs:text-xs font-black">STABLE_001</span>
                             </div>
                             <div className="flex flex-col">
-                                <span className="text-[9px] text-auron-text-muted uppercase tracking-widest font-black">NETWORK_LATENCY</span>
-                                <span className="text-white text-xs font-black">18.42_MS</span>
+                                <span className="text-[8px] xs:text-[9px] text-auron-text-muted uppercase tracking-widest font-black">NETWORK_LATENCY</span>
+                                <span className="text-white text-[10px] xs:text-xs font-black truncate max-w-[50px] xs:max-w-none">18.42_MS</span>
                             </div>
                         </div>
                         <button className="flex items-center space-x-3 text-[10px] font-black text-white hover:text-auron-primary transition-colors uppercase tracking-[0.4em] px-4 py-2 border border-white/10 hover:border-auron-primary/30">
@@ -65,7 +65,7 @@ const Dashboard = () => {
                         </div>
                         <p className="text-[10px] font-black text-auron-text-muted uppercase tracking-[0.5em] mb-4">TOTAL_LIQUID_VALUE</p>
                         <div className="flex items-baseline space-x-2 xs:space-x-3 mb-6 xs:mb-8">
-                            <span className="text-3xl xs:text-4xl sm:text-6xl md:text-7xl font-black text-white font-mono leading-none tracking-tighter">
+                            <span className="text-[clamp(2rem,10vw,5rem)] font-black text-white font-mono leading-none tracking-tighter">
                                 {walletInfo.totalBalanceUsd}
                             </span>
                             <span className="text-base xs:text-lg md:text-xl font-black text-auron-primary">USD</span>
@@ -88,7 +88,7 @@ const Dashboard = () => {
                             <ShieldCheck className="w-5 h-5 text-auron-success" />
                         </div>
                         <div className="my-6 xs:my-8">
-                            <span className="text-4xl xs:text-6xl font-black text-white font-mono">98</span>
+                            <span className="text-[clamp(1.5rem,8vw,4rem)] font-black text-white font-mono">98</span>
                             <span className="text-base xs:text-lg font-black text-auron-text-muted">/100</span>
                         </div>
                         <div className="w-full bg-white/5 h-1 rounded-full overflow-hidden">
@@ -102,7 +102,7 @@ const Dashboard = () => {
                             <Cpu className="w-5 h-5 text-auron-primary" />
                         </div>
                         <div className="my-6 xs:my-8">
-                            <span className="text-4xl xs:text-6xl font-black text-white font-mono">12</span>
+                            <span className="text-[clamp(1.5rem,8vw,4rem)] font-black text-white font-mono">12</span>
                             <span className="text-base xs:text-lg font-black text-auron-text-muted">SIG</span>
                         </div>
                         <p className="text-[10px] text-auron-text-muted italic font-mono uppercase tracking-widest text-right">SYNC_CURRENT</p>

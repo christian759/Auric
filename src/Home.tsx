@@ -57,14 +57,14 @@ const Home = () => {
                 <div className="content-wrapper">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                         <div className="hero-content relative z-10">
-                            <div className="flex items-center space-x-3 mb-8">
+                            <div className="hidden xs:flex items-center space-x-3 mb-8">
                                 <div className="p-2 border border-auron-primary/30 bg-auron-primary/5">
                                     <Terminal className="w-4 h-4 text-auron-primary" />
                                 </div>
                                 <span className="text-[9px] md:text-[10px] font-black uppercase tracking-[0.4em] text-auron-primary">PROTOCOL_STATE: ACTIVE</span>
                             </div>
 
-                            <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-black text-white leading-[0.9] tracking-tighter uppercase mb-6 md:mb-10">
+                            <h1 className="text-[clamp(1.75rem,8vw,6rem)] font-black text-white leading-[0.9] tracking-tighter uppercase mb-6 md:mb-10">
                                 <KineticText type="chars">SOVEREIGN</KineticText><br />
                                 <span className="text-auron-primary italic">LIQUIDITY</span><br />
                                 <KineticText type="chars" delay={0.4}>CONTROL.</KineticText>
@@ -114,7 +114,7 @@ const Home = () => {
                             <div key={stat.label} className="flex flex-col space-y-2">
                                 <span className="text-[9px] font-black text-auron-primary uppercase tracking-[0.4em]">{stat.label}</span>
                                 <div className="flex items-baseline space-x-2">
-                                    <span className="text-2xl xs:text-3xl font-black text-white font-mono">{stat.value}</span>
+                                    <span className="text-[clamp(1.5rem,5vw,3rem)] font-black text-white font-mono">{stat.value}</span>
                                     <span className="text-[9px] xs:text-[10px] text-auron-text-muted font-black uppercase">{stat.unit}</span>
                                 </div>
                                 <div className="h-[2px] bg-white/5 w-full relative">

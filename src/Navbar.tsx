@@ -25,9 +25,9 @@ const Navbar = ({ isConnected, onConnect }: NavbarProps) => {
         <nav ref={navRef} className="fixed top-0 left-0 right-0 h-20 bg-auron-bg/95 border-b border-white/10 z-[9999] px-4 md:px-6">
             <div className="max-w-7xl mx-auto h-full flex items-center justify-between gap-4">
                 {/* Logo */}
-                <NavLink to="/" className="flex items-center space-x-2 group nav-item shrink-0">
-                    <Shield className="w-7 h-7 text-auron-primary transition-transform group-hover:rotate-12" />
-                    <span className="text-xl font-black tracking-tighter text-white">AURON</span>
+                <NavLink to="/" className="flex items-center space-x-1 xs:space-x-2 group nav-item shrink-0">
+                    <Shield className="w-5 h-5 xs:w-7 xs:h-7 text-auron-primary transition-transform group-hover:rotate-12" />
+                    <span className="text-lg xs:text-xl font-black tracking-tighter text-white">AURON</span>
                 </NavLink>
 
                 {/* Desktop Navigation - Higher visibility, lower breakpoint for mobile menu */}
@@ -57,7 +57,7 @@ const Navbar = ({ isConnected, onConnect }: NavbarProps) => {
                             }`}
                     >
                         <Wallet className="w-3.5 h-3.5" />
-                        <span className="whitespace-nowrap">
+                        <span className="truncate max-w-[40px] md:max-w-none">
                             {isConnected ? 'LIVE' : 'CONNECT'}
                         </span>
                     </button>
